@@ -1,0 +1,22 @@
+HashGuard/
+│── main.py
+│── ui/
+│   ├── dashboard.py
+│   ├── file_integrity_tab.py
+│   ├── log_monitor_tab.py
+│   ├── simulation_tab.py
+│   ├── chatbot_tab.py
+│
+│── core/
+│   ├── hash_checker.py
+│   ├── event_monitor.py
+│   ├── detection_engine.py
+│   ├── log_replay.py
+│
+│── data/
+│   ├── baseline_hashes.json
+│   ├── sample_attack_logs.json
+│   ├── chatbot_knowledge.json
+│
+│── reports/
+│   ├── forensic_logs.csv
