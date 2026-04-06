@@ -32,6 +32,10 @@ class RemovableDriveEventHandler(FileSystemEventHandler):
         if not event.is_directory:
             self.callback(event.src_path)
 
+    def on_modified(self, event):
+        if not event.is_directory:
+            self.callback(event.src_path)
+
     def on_moved(self, event):
         if not event.is_directory:
             self.callback(event.dest_path)
